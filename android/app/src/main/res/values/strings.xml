@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TrackWork</string>
+    <string name="title_activity_main">TrackWork</string>
+    <string name="package_name">com.trackwork.app</string>
+    <string name="custom_url_scheme">com.trackwork.app</string>
+</resources>

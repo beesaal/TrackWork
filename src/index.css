@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+  
+  body {
+    @apply bg-gray-950 text-white font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  ::-webkit-scrollbar {
+    @apply w-2 h-2;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-white/5 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-white/20 rounded-full hover:bg-white/30 transition-colors;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-blue-500/10;
+  }
+}
+
+/* ============================================
+   LIGHT THEME STYLES - Applied when html has class "light"
+   ============================================ */
+
+html.light {
+  background-color: #f3f4f6;
+}
+
+html.light body {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+html.light .glass-effect {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-color: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+html.light .gradient-text {
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html.light input,
+html.light select,
+html.light textarea {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.2);
+  color: #111827;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+html.light .card-hover:hover {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+html.light .border-white\/10 {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light .border-white\/20 {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+html.light .bg-white\/5,
+html.light .bg-white\/10,
+html.light .bg-white\/20 {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+html.light .bg-white\/10 {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light .text-white\/40,
+html.light .text-white\/60,
+html.light .text-white\/70,
+html.light .text-white\/80 {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+html.light .text-white {
+  color: #111827;
+}
+
+html.light .bg-gradient-to-br.from-gray-950,
+html.light .bg-gradient-to-br.from-gray-950.via-gray-900,
+html.light .bg-gradient-to-br.from-gray-950.via-gray-900.to-black {
+  background: #f3f4f6;
+}
+
+html.light .bg-black\/80 {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+html.light button.bg-white\/10 {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light button.bg-white\/10:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+html.light .divide-white\/10 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light .bg-gray-950 {
+  background-color: #f3f4f6;
+}
+
+html.light .bg-gray-950\/95 {
+  background-color: rgba(243, 244, 246, 0.95);
+}
+
+html.light .text-gray-950 {
+  color: #f3f4f6;
+}
+
+html.light .bg-white\/20 {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+html.light .bg-white\/30 {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+html.light .hover\:bg-white\/10:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light .hover\:bg-white\/20:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Keep button text white on colored backgrounds */
+html.light button.bg-blue-600,
+html.light button.bg-blue-500,
+html.light .bg-blue-600,
+html.light .bg-blue-500,
+html.light button[class*="from-blue-600"],
+html.light button[class*="to-blue-700"] {
+  color: white !important;
+}
